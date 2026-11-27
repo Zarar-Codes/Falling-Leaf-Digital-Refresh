@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  /* Proposed Redesign Palette for Falling Leaf Landscapes */
+  --color-forest: #253C32;
+  --color-forest-deep: #1B2C24;
+  --color-olive: #69785B;
+  --color-sage: #AAB5A0;
+  --color-limestone: #F2F0E8;
+  --color-limestone-soft: #F7F5EF;
+  --color-sand: #D8CEBD;
+  --color-charcoal: #292D29;
+  --color-ink-muted: #525852;
+
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, serif;
+  --font-heading: "Sora", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-limestone);
+    color: var(--color-charcoal);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

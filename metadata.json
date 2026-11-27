@@ -1,0 +1,8 @@
+{
+  "name": "Falling Leaf Landscapes",
+  "description": "Landscape design, construction and garden maintenance across the Northern and Eastern suburbs of Sydney, NSW.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
